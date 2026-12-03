@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "sprites": {
+    "player_idle": {
+      "path": "player_idle.png",
+      "w": 64,
+      "h": 64,
+      "frames": 4
+    },
+    "player_run": {
+      "path": "player_run.png",
+      "w": 64,
+      "h": 64,
+      "frames": 4
+    },
+    "player_jump": {
+      "path": "player_jump.png",
+      "w": 64,
+      "h": 64,
+      "frames": 2
+    },
+    "player_fall": {
+      "path": "player_fall.png",
+      "w": 64,
+      "h": 64,
+      "frames": 2
+    },
+    "player_dash": {
+      "path": "player_dash.png",
+      "w": 64,
+      "h": 64,
+      "frames": 2
+    },
+    "player_parry": {
+      "path": "player_parry.png",
+      "w": 64,
+      "h": 64,
+      "frames": 2
+    },
+    "player_wall": {
+      "path": "player_wall.png",
+      "w": 64,
+      "h": 64,
+      "frames": 2
+    },
+    "player_heal": {
+      "path": "player_heal.png",
+      "w": 64,
+      "h": 64,
+      "frames": 2
+    },
+    "player_atk_veredicto": {
+      "path": "player_atk_veredicto.png",
+      "w": 64,
+      "h": 64,
+      "frames": 4
+    },
+    "player_atk_ruego": {
+      "path": "player_atk_ruego.png",
+      "w": 64,
+      "h": 64,
+      "frames": 4
+    },
+    "player_atk_sarmiento": {
+      "path": "player_atk_sarmiento.png",
+      "w": 64,
+      "h": 64,
+      "frames": 4
+    },
+    "boss_facilis": {
+      "path": "boss_facilis.png",
+      "w": 128,
+      "h": 128,
+      "frames": 8,
+      "states": {
+        "idle": [
+          0,
+          1
+        ],
+        "telegraph": [
+          2,
+          3
+        ],
+        "attack": [
+          4,
+          5
+        ],
+        "phase2": [
+          6,
+          7
+        ]
+      }
+    },
+    "boss_carmina": {
+      "path": "boss_carmina.png",
+      "w": 128,
+      "h": 128,
+      "frames": 8,
+      "states": {
+        "idle": [
+          0,
+          1
+        ],
+        "telegraph": [
+          2,
+          3
+        ],
+        "attack": [
+          4,
+          5
+        ],
+        "phase2": [
+          6,
+          7
+        ]
+      }
+    },
+    "boss_malacor": {
+      "path": "boss_malacor.png",
+      "w": 128,
+      "h": 128,
+      "frames": 8,
+      "states": {
+        "idle": [
+          0,
+          1
+        ],
+        "telegraph": [
+          2,
+          3
+        ],
+        "attack": [
+          4,
+          5
+        ],
+        "phase2": [
+          6,
+          7
+        ]
+      }
+    },
+    "boss_custodio": {
+      "path": "boss_custodio.png",
+      "w": 128,
+      "h": 128,
+      "frames": 8,
+      "states": {
+        "idle": [
+          0,
+          1
+        ],
+        "telegraph": [
+          2,
+          3
+        ],
+        "attack": [
+          4,
+          5
+        ],
+        "phase2": [
+          6,
+          7
+        ]
+      }
+    },
+    "boss_seraphina": {
+      "path": "boss_seraphina.png",
+      "w": 128,
+      "h": 128,
+      "frames": 8,
+      "states": {
+        "idle": [
+          0,
+          1
+        ],
+        "telegraph": [
+          2,
+          3
+        ],
+        "attack": [
+          4,
+          5
+        ],
+        "phase2": [
+          6,
+          7
+        ]
+      }
+    },
+    "boss_miracle": {
+      "path": "boss_miracle.png",
+      "w": 128,
+      "h": 128,
+      "frames": 8,
+      "states": {
+        "idle": [
+          0,
+          1
+        ],
+        "telegraph": [
+          2,
+          3
+        ],
+        "attack": [
+          4,
+          5
+        ],
+        "phase2": [
+          6,
+          7
+        ]
+      }
+    },
+    "env_prie_dieu": {
+      "path": "env_prie_dieu.png",
+      "w": 64,
+      "h": 80,
+      "frames": 1
+    },
+    "env_floor_tile": {
+      "path": "env_floor_tile.png",
+      "w": 64,
+      "h": 32,
+      "frames": 1
+    },
+    "env_platform": {
+      "path": "env_platform.png",
+      "w": 96,
+      "h": 18,
+      "frames": 1
+    },
+    "env_stained_glass": {
+      "path": "env_stained_glass.png",
+      "w": 96,
+      "h": 192,
+      "frames": 1
+    },
+    "proj_fire_orb": {
+      "path": "proj_fire_orb.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "proj_blood_crescent": {
+      "path": "proj_blood_crescent.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "proj_skull": {
+      "path": "proj_skull.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "proj_feather": {
+      "path": "proj_feather.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "proj_spear": {
+      "path": "proj_spear.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "proj_holy_orb": {
+      "path": "proj_holy_orb.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "ui_flask_full": {
+      "path": "ui_flask_full.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "ui_flask_empty": {
+      "path": "ui_flask_empty.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "ui_weapon_veredicto": {
+      "path": "ui_weapon_veredicto.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "ui_weapon_ruego": {
+      "path": "ui_weapon_ruego.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    },
+    "ui_weapon_sarmiento": {
+      "path": "ui_weapon_sarmiento.png",
+      "w": 32,
+      "h": 32,
+      "frames": 1
+    }
+  }
+}

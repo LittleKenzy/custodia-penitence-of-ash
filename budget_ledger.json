@@ -1,0 +1,13 @@
+{
+  "project": "custodia_penitence",
+  "mode": "byog",
+  "loop_mode": "campaign",
+  "goal_type": "budget",
+  "limits": {
+    "max_usd": 10.0,
+    "max_wall_hours": 2.0
+  },
+  "target": null,
+  "held": {},
+  "entries": []
+}

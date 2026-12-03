@@ -1,0 +1,13 @@
+{
+  "name": "custodia-penitence-of-ash",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Blasphemous 2-inspired high-mechanic 2D gothic action boss-rush game with deterministic headless simulation and game-autoresearch visual replay verifier",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "sprites": "python scripts/generate_sprites.py",
+    "test": "node tests/verify_sim.mjs",
+    "replays": "node tests/record_replays.mjs",
+    "bench": "node tests/verify_sim.mjs --bench-only"
+  }
+}

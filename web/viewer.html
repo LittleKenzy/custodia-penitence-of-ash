@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CUSTODIA — Visual Replay Verifier (game-autoresearch)</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <span>◈ CUSTODIA VISUAL REPLAY VERIFIER</span>
+        <small id="replayMetaLabel">No replay loaded</small>
+      </div>
+      <div class="top-actions">
+        <span class="status-pill" id="assetCoverage">Sprites: ...</span>
+        <select class="btn" id="replaySelect" style="max-width:260px;"></select>
+        <button class="btn" id="btnGenReplay" title="Generate fresh seeded teacher replay">Generate Boss Replay</button>
+        <button class="btn active" id="btnToggleRl">RL / Hitbox Overlay</button>
+        <a class="btn primary" href="/">⚔ Play Live Game</a>
+      </div>
+    </header>
+
+    <main class="stage-wrap">
+      <canvas id="gameCanvas" width="1280" height="720"></canvas>
+    </main>
+
+    <div class="event-strip" id="eventStrip"></div>
+
+    <div class="viewer-bar">
+      <button class="btn primary" id="btnPlayPause">▶ Play</button>
+      <button class="btn" id="btnStepBack">◀ -1</button>
+      <button class="btn" id="btnStepFwd">+1 ▶</button>
+      <select class="btn" id="speedSelect">
+        <option value="0.25">0.25×</option>
+        <option value="0.5">0.5×</option>
+        <option value="1" selected>1×</option>
+        <option value="2">2×</option>
+        <option value="4">4×</option>
+      </select>
+      <input type="range" id="scrubber" min="0" max="100" value="0" />
+      <span id="tickCounter" style="font-family:monospace;min-width:140px;text-align:right;">0 / 0 (0.0s)</span>
+    </div>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

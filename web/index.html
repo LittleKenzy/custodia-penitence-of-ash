@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CUSTODIA: PENITENCE OF ASH — 2D Dark-Gothic Boss Action</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <span>✝ CUSTODIA: PENITENCE OF ASH</span>
+        <small id="arenaLabel">Sanctum of Six Penances</small>
+      </div>
+      <div class="top-actions">
+        <span class="status-pill" id="assetStatus">Loading sprites...</span>
+        <button class="btn" id="btnSanctum">Sanctum Menu</button>
+        <button class="btn" id="btnAutopilot" title="Watch Scripted Teacher AI fight live [T]">AI Demo [T]</button>
+        <button class="btn" id="btnDebug" title="Hitboxes & RL Legal Mask [G]">Debug [G]</button>
+        <button class="btn" id="btnMute" title="Mute/Unmute Audio [M]">Audio [M]</button>
+        <a class="btn primary" href="/viewer.html">Replay Verifier</a>
+      </div>
+    </header>
+
+    <main class="stage-wrap">
+      <canvas id="gameCanvas" width="1280" height="720"></canvas>
+
+      <!-- Main Sanctum / Boss Select Overlay -->
+      <div class="overlay" id="menuOverlay">
+        <div class="panel">
+          <h1>CUSTODIA</h1>
+          <p class="subtitle">PENITENCE OF ASH &nbsp;✦&nbsp; THREE SACRED WEAPONS &nbsp;✦&nbsp; SIX MULTI-PHASE BOSSES</p>
+
+          <div style="display:flex;justify-content:center;gap:12px;margin-bottom:14px;flex-wrap:wrap;">
+            <button class="btn primary" id="btnStartPilgrimage" style="padding:10px 22px;font-size:14px;">
+              ⚔ BEGIN PILGRIMAGE (ALL 6 BOSSES + ROSARY UPGRADES)
+            </button>
+            <a class="btn" href="/viewer.html" style="padding:10px 18px;font-size:13px;">
+              ◈ OPEN VISUAL REPLAY VERIFIER
+            </a>
+          </div>
+
+          <div style="font-size:11px;letter-spacing:0.14em;color:#c99b42;margin-top:8px;">OR CHALLENGE ANY BOSS DIRECTLY (BOSS RUSH SANCTUM)</div>
+          <div class="boss-grid" id="bossGrid"></div>
+
+          <div style="font-size:11px;color:#b8a58c;line-height:1.6;">
+            <b>3 WEAPONS [1/2/3 or Q]:</b>
+            <span style="color:#ffae42;">Veredicto</span> (Heavy Fire Flail, [C] Ignite) &nbsp;|&nbsp;
+            <span style="color:#ff5a66;">Ruego Al Alba</span> (Greatblade, Wide Parry, Air [S+Atk] Dive Slam, [C] Blood Pact) &nbsp;|&nbsp;
+            <span style="color:#6cd6ff;">Sarmiento &amp; Centella</span> (Twin Lightning Rapiers, 3-Tier Charge)
+          </div>
+        </div>
+      </div>
+
+      <!-- Victory / Defeat / Rosary Bead Upgrade Overlay -->
+      <div class="overlay hidden" id="resultOverlay">
+        <div class="panel" style="max-width:680px;">
+          <h1 id="resultTitle">BOSS VANQUISHED</h1>
+          <p class="subtitle" id="resultStats"></p>
+          <div id="beadSection" class="hidden">
+            <div style="font-size:12px;color:#f3d586;letter-spacing:0.1em;margin-bottom:6px;">
+              CHOOSE A ROSARY BEAD AT THE PRIE DIEU ALTAR
+            </div>
+            <div class="bead-grid" id="beadGrid"></div>
+          </div>
+          <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px;">
+            <button class="btn primary" id="btnNextOrRetry">RETRY</button>
+            <button class="btn" id="btnSaveReplay">SAVE &amp; INSPECT REPLAY</button>
+            <button class="btn" id="btnBackMenu">SANCTUM MENU</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="controls-bar">
+      <span><b>A/D</b> Move</span>
+      <span><b>W/Space</b> Jump / Double Jump / Wall Jump</span>
+      <span><b>J / Click</b> Attack</span>
+      <span><b>S+Atk (Air)</b> Ruego Dive Slam</span>
+      <span><b>F / R-Click</b> Parry &amp; Riposte</span>
+      <span><b>Shift</b> Air-Dash</span>
+      <span><b>1/2/3 / Q</b> Switch Weapon</span>
+      <span><b>C</b> Weapon Special</span>
+      <span><b>R / V</b> Prayer</span>
+      <span><b>H</b> Bile Flask</span>
+      <span><b>E</b> Execute Staggered</span>
+    </footer>
+  </div>
+
+  <script type="module" src="/game.js"></script>
+</body>
+</html>
